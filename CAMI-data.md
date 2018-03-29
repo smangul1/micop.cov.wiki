@@ -27,4 +27,4 @@ awk 'NR==FNR{c[$1]++;next};c[$1] == 0' CAMI_low_S001 CLARK_low_S001 > FP_CLARK_l
 awk 'NR==FNR{c[$1]++;next};c[$1] > 0' CAMI_low_S001 CLARK_low_S001 > TP_CLARK_low_S001
 ```
 
-
+- Extract species, if not a possible genus by using grep for example 
