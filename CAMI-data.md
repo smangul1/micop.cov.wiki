@@ -32,3 +32,12 @@ awk 'NR==FNR{c[$1]++;next};c[$1] > 0' CAMI_low_S001 CLARK_low_S001 > TP_CLARK_lo
 
 # Paper data is taken from 
 https://www.nature.com/articles/nmeth.4458
+
+
+# 
+
+/u/home/j/jrotman/project-zarlab/cami/cami_submissions/high_S001
+
+
+CLARK_TP_sorted
+CLARK_FP_sorted
