@@ -28,3 +28,7 @@ awk 'NR==FNR{c[$1]++;next};c[$1] > 0' CAMI_low_S001 CLARK_low_S001 > TP_CLARK_lo
 ```
 
 - Extract species, if not a possible genus by using grep for example 
+
+
+# Paper data is taken from 
+https://www.nature.com/articles/nmeth.4458
